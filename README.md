@@ -33,7 +33,3 @@ I then trained a Logistic Regression model to predict the presence of heart dise
 
 - **Accuracy:** 78%
 
-
-- Add precision, recall and ROC-AUC metrics
-
-> **Disclaimer:** this is an educational project and must not be used for real medical diagnosis.
